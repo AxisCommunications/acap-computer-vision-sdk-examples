@@ -5,9 +5,10 @@
 > [!WARNING]
 > **Archived**
 >
-> This repository is archived and no longer actively maintained. The system prerequisites required to run these tools are no longer included in AXIS OS 13.
-> The tools may continue to work on a limited number of legacy products until the end of the LTS 2026 support period, but will receive no further updates.
+> This repository is archived and no longer actively maintained.
+> The system prerequisites required to run this application are no longer included in AXIS OS 13.
 > Developers should migrate to the [ACAP Native SDK examples](https://github.com/AxisCommunications/acap-native-sdk-examples) to ensure compatibility with newer AXIS OS versions.
+> For general ACAP development guidance, see the [ACAP documentation](https://developer.axis.com/acap/).
 
 [![CI](https://github.com/AxisCommunications/acap-computer-vision-sdk-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/AxisCommunications/acap-computer-vision-sdk-examples/actions/workflows/ci.yml)
 
