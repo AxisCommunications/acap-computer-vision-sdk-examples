@@ -3,7 +3,7 @@
 # ACAP Computer Vision SDK examples
 
 > [!WARNING]
-> **Archived and deprecated**
+> **Archived**
 >
 > This repository is archived and no longer actively maintained. The system prerequisites required to run these tools are no longer included in AXIS OS 13.
 > The tools may continue to work on a limited number of legacy products until the end of the LTS 2026 support period, but will receive no further updates.
