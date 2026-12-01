@@ -2,12 +2,20 @@
 
 # ACAP Computer Vision SDK examples
 
+> [!WARNING]
+> **Archived**
+>
+> This repository is archived and no longer actively maintained.
+> The system prerequisites required to run this application are no longer included in AXIS OS 13.
+> Developers should migrate to the [ACAP Native SDK examples](https://github.com/AxisCommunications/acap-native-sdk-examples) to ensure compatibility with newer AXIS OS versions.
+> For general ACAP development guidance, see the [ACAP documentation](https://developer.axis.com/acap/).
+
 [![CI](https://github.com/AxisCommunications/acap-computer-vision-sdk-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/AxisCommunications/acap-computer-vision-sdk-examples/actions/workflows/ci.yml)
 
 > **Note:**
 >
 > - New Axis products released on AXIS OS 12.x will not have container support.
-> - [All products with existing container support](https://www.axis.com/support/tools/product-selector/shared/%5B%7B%22index%22%3A%5B10%2C0%5D%2C%22value%22%3A%22ARTPEC-8%22%7D%2C%7B%22index%22%3A%5B10%2C2%5D%2C%22value%22%3A%22Yes%22%7D%5D)
+> - [All products with existing container support](https://www.axis.com/support/tools/product-selector/shared/%7B%22ContainerSupport%22:true%7D)
 >   will be supported until end of 2031 when [AXIS OS 2026 LTS](https://help.axis.com/en-us/axis-os) reaches end of life.
 > - The recommended way to build analytics, computer vision and machine learning applications on Axis devices with ACAP support,
 >   is to use the ACAP Native SDK. For usage see the [acap-native-sdk-examples](https://github.com/AxisCommunications/acap-native-sdk-examples)
